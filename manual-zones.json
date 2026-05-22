@@ -1,0 +1,58 @@
+{
+  "asOf": "2026-05-18",
+  "symbols": {
+    "MNQ": {
+      "notes": "/NQ at 29131.25 continuing Friday's selloff, trading below the 29246-29283 cluster with resistance stacked above at 29447 and 29693; nearest support at 29055-29075 then 28944-28976.",
+      "zones": [
+        { "id": "R1", "top": 29283.75, "bot": 29246.75, "strength": 7, "tags": [] },
+        { "id": "R2", "top": 29480.00, "bot": 29447.00, "strength": 8, "tags": [] },
+        { "id": "R3", "top": 29693.00, "bot": 29640.75, "strength": 9, "tags": [] },
+        { "id": "S1", "top": 29075.00, "bot": 29055.50, "strength": 7, "tags": [] },
+        { "id": "S2", "top": 28976.00, "bot": 28944.75, "strength": 8, "tags": [] },
+        { "id": "S3", "top": 28742.00, "bot": 28695.25, "strength": 7, "tags": [] },
+        { "id": "S4", "top": 28552.00, "bot": 28460.00, "strength": 7, "tags": [] }
+      ]
+    },
+    "MES": {
+      "notes": "/ES at 7403 breaking below the 7410-7475 range that held last week; Fri LOD at 7420 now overhead resistance with support at 7363-7370 and 7327-7320 below.",
+      "zones": [
+        { "id": "R1", "top": 7420.25, "bot": 7410.50, "strength": 8, "tags": [] },
+        { "id": "R2", "top": 7475.75, "bot": 7454.75, "strength": 8, "tags": [] },
+        { "id": "S1", "top": 7370.75, "bot": 7363.25, "strength": 7, "tags": [] },
+        { "id": "S2", "top": 7327.25, "bot": 7320.00, "strength": 7, "tags": [] },
+        { "id": "S3", "top": 7300.75, "bot": 7295.75, "strength": 7, "tags": [] },
+        { "id": "S4", "top": 7274.50, "bot": 7265.75, "strength": 7, "tags": [] }
+      ]
+    },
+    "MYM": {
+      "notes": "/YM at 49411 bouncing off the 49190-49237 demand zone after Friday's selloff from the 50043-50256 supply; price sitting just above demand z2 with supply z1 far above.",
+      "zones": [
+        { "id": "R1", "top": 50256.00, "bot": 50043.00, "strength": 8, "tags": [] },
+        { "id": "S1", "top": 49237.00, "bot": 49190.00, "strength": 7, "tags": [] },
+        { "id": "S2", "top": 48795.00, "bot": 48608.00, "strength": 7, "tags": [] }
+      ]
+    },
+    "SPY": {
+      "notes": "SPY at 739.17 pre-market breaking below the 743.46-744.50 resistance cluster and Fri LOD 738; Wed LOD 735.47 and gap level 727.82 are key downside targets.",
+      "zones": [
+        { "id": "R1", "top": 744.50, "bot": 743.46, "strength": 8, "tags": [] },
+        { "id": "R2", "top": 738.00, "bot": 737.00, "strength": 7, "tags": [] },
+        { "id": "S1", "top": 736.13, "bot": 735.47, "strength": 7, "tags": [] },
+        { "id": "S2", "top": 732.56, "bot": 731.70, "strength": 7, "tags": [] },
+        { "id": "S3", "top": 728.50, "bot": 727.82, "strength": 8, "tags": [] },
+        { "id": "S4", "top": 724.87, "bot": 724.38, "strength": 7, "tags": [] }
+      ]
+    },
+    "QQQ": {
+      "notes": "QQQ at 708.93 pre-market breaking below the 713.94-714.59 zone that was support last week; now in the 704.83-705.55 demand area with resistance stacked at 708.42 and 713.94 above.",
+      "zones": [
+        { "id": "R1", "top": 708.42, "bot": 706.83, "strength": 7, "tags": [] },
+        { "id": "R2", "top": 714.59, "bot": 713.94, "strength": 8, "tags": [] },
+        { "id": "S1", "top": 705.55, "bot": 704.83, "strength": 7, "tags": [] },
+        { "id": "S2", "top": 702.22, "bot": 701.24, "strength": 7, "tags": [] },
+        { "id": "S3", "top": 697.64, "bot": 696.64, "strength": 7, "tags": [] },
+        { "id": "S4", "top": 690.75, "bot": 686.48, "strength": 7, "tags": [] }
+      ]
+    }
+  }
+}

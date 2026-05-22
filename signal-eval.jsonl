@@ -1,0 +1,2 @@
+{"ts":1779480605880,"symbol":"MNQ","type":"RECLAIM_NEXT_ZONE_TESTED","signalId":null,"zoneId":"R1","zoneType":"SUPPLY","nextZoneId":"R2","pctThreshold":0.9,"barIdx":220}
+{"ts":1779480606109,"symbol":"MES","type":"RECLAIM_NEXT_ZONE_TESTED","signalId":null,"zoneId":"R1","zoneType":"SUPPLY","nextZoneId":"R2","pctThreshold":0.9,"barIdx":220}
